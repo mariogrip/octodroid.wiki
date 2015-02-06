@@ -40,11 +40,11 @@ Octodroid uses a static objects to make developing easy and quick to developers 
 * util.refreshJson(String ip, String api, String key) || void
 
 **Util_decode:**
-util_decode.decodeVersions()
-util_decode.decodeConnections()
-util_decode.decodeFiles()
-util_decode.decodeJob()
-util_decode.decodePrinter()
+* util_decode.decodeVersions()
+* util_decode.decodeConnections()
+* util_decode.decodeFiles()
+* util_decode.decodeJob()
+* util_decode.decodePrinter()
 
 
 Work in Progress
