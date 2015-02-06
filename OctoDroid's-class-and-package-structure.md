@@ -2,7 +2,7 @@
 
 **com.mariogrip.octodroid:**
 *    - MainActivity | The main class that will be called first when OctoDroid starts
-*    - Memory | Where all the information that is fetched from octoprint is stored
+*    - Memory | Where all the information that is fetched from octoprint is stored [Read here for more infomation about util and memory files]([Understanding OctoDroid's util and memory library](https://github.com/mariogrip/octodroid/wiki/Understanding-OctoDroid's-util-and-memory-library))
 *    - sendbug | Activity class for sendbug activity
 *    - service | Service class for octodroid handles Notifications in the background
 *    - util       | [Read here for more infomation about util and memory files]([Understanding OctoDroid's util and memory library](https://github.com/mariogrip/octodroid/wiki/Understanding-OctoDroid's-util-and-memory-library))
