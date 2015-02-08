@@ -10,7 +10,7 @@ All things in the check list is correct, then try this in your browser:
 http://(your-ip)/api/job does it json format? 
 
 example:
-`{
+```{
   "progress": {
     "completion": 100.0, 
     "printTime": 4337, 
@@ -33,7 +33,7 @@ example:
     }
   }, 
   "state": "Operational"
-}`
+}```
 
 if it says that it needs API, than that's fine.
 
