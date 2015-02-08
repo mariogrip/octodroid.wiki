@@ -7,9 +7,9 @@ Check list:
 * Have you turned on API in OctoPrint's settings?
 
 if all the things in the check list is correct and it still not works, then try this in your browser: 
-http://(your-ip)/api/job does it json format? 
+http://(your-ip)/api/job
 
-example:
+Should respond something like this:
 ```JSON
 {
   "progress": {
@@ -37,11 +37,11 @@ example:
 }
 ```
 
-if it says that it needs API, than that's fine.
-
 if it says something like, cannot find folder or file then you need to upgrade you octoprint
 
-If it still not works, open an issue: https://github.com/mariogrip/octodroid/issues
+If it displays like it should (as the example shows) and the IP is correctly enter in octodroid then it may be a bug in octodroid, so please open an issue: https://github.com/mariogrip/octodroid/issues 
+
+If this didn't help you, please open an issue and we will help you as fast as we can: https://github.com/mariogrip/octodroid/issues
 
 ## How to Develop to OctoDroid's git repository: 
 
