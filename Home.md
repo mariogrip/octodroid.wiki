@@ -6,11 +6,12 @@ Check list:
 * Is there any spaces or characters that shouldn't be there?
 * Have you turned on API in OctoPrint's settings?
 
-All things in the check list is correct, then try this in your browser: 
+if all the things in the check list is correct and it still not works, then try this in your browser: 
 http://(your-ip)/api/job does it json format? 
 
 example:
-```{
+```JSON
+{
   "progress": {
     "completion": 100.0, 
     "printTime": 4337, 
@@ -33,7 +34,8 @@ example:
     }
   }, 
   "state": "Operational"
-}```
+}
+```
 
 if it says that it needs API, than that's fine.
 
