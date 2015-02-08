@@ -1,4 +1,4 @@
-Work in progress> 
+Work in progress
 
 ## I cannot connect to OctoPrint with octoDroid:
 
