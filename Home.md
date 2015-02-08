@@ -3,7 +3,7 @@
 Check list:
 * Is it correct IP address? (example: 192.168.1.10)
 * Is it correct API key? (example: FE223F4C0E534B3998HE85609D1402C3)
-* Is there any spaces that shouldn't be there?
+* Is there any spaces or characters that shouldn't be there?
 * Have you turned on API in OctoPrint's settings?
 
 All things in the check list is correct, then try this in your browser: 
