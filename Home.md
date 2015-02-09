@@ -50,6 +50,7 @@ If this didn't help you, please open an issue and we will help you as fast as we
 
 ## How to Develop to OctoDroid's git repository: 
 
+### Setup:
 1. Download android studio: http://developer.android.com/sdk/index.html
 1. Setup Android studio (http://developer.android.com/sdk/installing/index.html?pkg=studio)
 1. Setup Android packages (http://developer.android.com/sdk/installing/adding-packages.html)
@@ -57,8 +58,10 @@ If this didn't help you, please open an issue and we will help you as fast as we
 ```bash
 git clone https://github.com/mariogrip/octodroid.git
 ```
-1. Import the project into Android studio
+5. Import the project into Android studio
 
+
+### Development docs:
 * [Understanding OctoDroid's util and memory library](https://github.com/mariogrip/octodroid/wiki/Understanding-OctoDroid's-util-and-memory-library)
 * [OctoDroid's class and package structure](https://github.com/mariogrip/octodroid/wiki/OctoDroid's-class-and-package-structure)
 
